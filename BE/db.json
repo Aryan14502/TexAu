@@ -1,0 +1,46 @@
+{
+  "fields": {
+    "1": {
+      "id": 1,
+      "variable_name": "xyz",
+      "datatype": "int",
+      "required": true,
+      "hide": false,
+      "setvalue": null
+    },
+    "2": {
+      "id": 2,
+      "variable_name": "abc",
+      "datatype": "string",
+      "required": false,
+      "hide": false,
+      "setvalue": "sample"
+    },
+    "10": {
+      "id": 10,
+      "variable_name": "xyz",
+      "datatype": "int",
+      "required": true,
+      "hide": false,
+      "setvalue": null
+    }
+  },
+  "rules": {
+    "1": {
+      "id": 1,
+      "variable_name": "abc",
+      "datatype": "int",
+      "operator": "gt",
+      "value": 30,
+      "composition": "or"
+    },
+    "2": {
+      "id": 2,
+      "variable_name": "xyz",
+      "datatype": "int",
+      "operator": "lt",
+      "value": 10,
+      "composition": "and"
+    }
+  }
+}
